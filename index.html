@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>agpAIso</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="brand">
+      <h1><span class="agp">agp</span><span class="AI">AI</span><span class="so">so</span></h1>
+    </header>
+
+    <section class="checker">
+      <form id="checkForm" class="url-form" autocomplete="off">
+        <input id="urlInput" name="url" type="url" placeholder="Paste URL Link Here!" required />
+        <button id="analyzeBtn" type="submit">Analyze URL</button>
+      </form>
+
+      <label for="resultArea" class="result-label">Result</label>
+      <textarea id="resultArea" readonly placeholder="Result will appear here..."></textarea>
+
+      <div class="feedback-row">
+        <textarea id="feedbackInput" placeholder="Write feedback (optional)"></textarea>
+        <button id="feedbackBtn" type="button">Submit Feedback</button>
+      </div>
+
+      <div id="message" class="message" aria-live="polite"></div>
+    </section>
+
+    <footer class="credits">
+      <small>Developed by agpAIso Members</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
